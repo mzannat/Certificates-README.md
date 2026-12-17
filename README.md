@@ -8,7 +8,7 @@ Event: Biophysical Society Networking Event: Bridging the Theoretical and Experi
 Institution: University of Barishal
 Date: April 2025
 
-View Certificate
+![Best Poster Award](./Best_Poster_Presenter_certificate.jpg)
 
 2. Best Oral Presentation Award
 
@@ -16,7 +16,7 @@ Event: 2nd International Conference on Frontier Science: Integrating Technology 
 Institution: Bangladesh University of Engineering and Technology (BUET)
 Date: January 15–16, 2026
 
-View Certificate
+![Best Oral Presentation Award - BUET](./Best_Oral_Presenter_certificate.jpg)
 
 3. Best Oral Presentation Award
 
@@ -25,4 +25,4 @@ Organized by: Bangladesh Physical Society
 Institution: University of Dhaka
 Date: April 9–11, 2026
 
-View Certificate
+![Best Oral Presentation Award - International Conference on Physics 2026](./Best_Oral_Presenter_certificate_2026.jpg)
