@@ -1,5 +1,5 @@
 # Certificates-README.md
-This section contains my academic achievements, research awards, conference presentations, and research grants.
+This section showcases my research awards, and conference presentation recognitions.
 Research & Presentation Awards
 
 1. Best Poster Presentation Award
